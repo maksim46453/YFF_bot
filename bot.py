@@ -293,7 +293,7 @@ async def start(update: Update, context:ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(text, reply_markup=menu_kb)
 
  
-
+# test
 
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user_message = update.message.text

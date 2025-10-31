@@ -60,7 +60,7 @@ def init_db():
 
 client = OpenAI(
     base_url = "https://openrouter.ai/api/v1",
-    api_key = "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"
+    api_key = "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"
 )
 
 keyboard = [
